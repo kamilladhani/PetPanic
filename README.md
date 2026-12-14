@@ -15,7 +15,10 @@ npm install
 # Start development server
 npm run dev
 
-# Open http://localhost:5173 in your browser
+# Open http://localhost:5173/PetPanic/ in your browser
+
+# Build and verify the assets for https://www.kamilladhani.com/PetPanic/
+npm run build
 ```
 
 ## 🃏 Game Rules
